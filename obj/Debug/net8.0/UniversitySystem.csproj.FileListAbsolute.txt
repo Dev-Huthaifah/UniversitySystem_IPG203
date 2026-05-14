@@ -1,0 +1,15 @@
+E:\repos\UniversitySystem_IPG203\bin\Debug\net8.0\UniversitySystem.exe
+E:\repos\UniversitySystem_IPG203\bin\Debug\net8.0\UniversitySystem.deps.json
+E:\repos\UniversitySystem_IPG203\bin\Debug\net8.0\UniversitySystem.runtimeconfig.json
+E:\repos\UniversitySystem_IPG203\bin\Debug\net8.0\UniversitySystem.dll
+E:\repos\UniversitySystem_IPG203\bin\Debug\net8.0\UniversitySystem.pdb
+E:\repos\UniversitySystem_IPG203\obj\Debug\net8.0\UniversitySystem.GeneratedMSBuildEditorConfig.editorconfig
+E:\repos\UniversitySystem_IPG203\obj\Debug\net8.0\UniversitySystem.AssemblyInfoInputs.cache
+E:\repos\UniversitySystem_IPG203\obj\Debug\net8.0\UniversitySystem.AssemblyInfo.cs
+E:\repos\UniversitySystem_IPG203\obj\Debug\net8.0\UniversitySystem.csproj.CoreCompileInputs.cache
+E:\repos\UniversitySystem_IPG203\obj\Debug\net8.0\UniversitySystem.sourcelink.json
+E:\repos\UniversitySystem_IPG203\obj\Debug\net8.0\UniversitySystem.dll
+E:\repos\UniversitySystem_IPG203\obj\Debug\net8.0\refint\UniversitySystem.dll
+E:\repos\UniversitySystem_IPG203\obj\Debug\net8.0\UniversitySystem.pdb
+E:\repos\UniversitySystem_IPG203\obj\Debug\net8.0\UniversitySystem.genruntimeconfig.cache
+E:\repos\UniversitySystem_IPG203\obj\Debug\net8.0\ref\UniversitySystem.dll
